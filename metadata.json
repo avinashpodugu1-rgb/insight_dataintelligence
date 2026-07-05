@@ -1,0 +1,6 @@
+{
+  "name": "InsightFlow AI",
+  "description": "Accelerating Decisions with Intelligent Data. A production-grade AI-powered Data Intelligence Platform featuring GPU-accelerated visual pipelines, interactive analytics, and Gemini-powered decision engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
